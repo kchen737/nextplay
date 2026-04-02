@@ -1,0 +1,91 @@
+:root {
+  --text-strong: #0c0c0f;
+  --muted: #5c5f6b;
+  --muted-2: #8b8f9a;
+  --bg: #f0f1f5;
+  --column-bg: #fafbfc;
+  --column-border: #e2e4ea;
+  --column-shadow: 0 1px 2px rgba(15, 15, 20, 0.04);
+  --card-bg: #fff;
+  --card-border: #e8eaef;
+  --card-shadow: 0 1px 2px rgba(15, 15, 20, 0.06);
+  --overlay-shadow:
+    0 12px 24px rgba(15, 15, 20, 0.12),
+    0 4px 8px rgba(15, 15, 20, 0.06);
+  --drag-bg: #f3f4f7;
+  --accent: #4f46e5;
+  --accent-soft: rgba(79, 70, 229, 0.08);
+  --pill-bg: rgba(79, 70, 229, 0.1);
+  --pill-fg: #4338ca;
+  --pill-border: rgba(79, 70, 229, 0.25);
+  --dialog-bg: #fff;
+  --dialog-border: #e2e4ea;
+  --dialog-shadow:
+    0 24px 48px rgba(15, 15, 20, 0.12),
+    0 8px 16px rgba(15, 15, 20, 0.06);
+  --input-bg: #fff;
+  --input-border: #d8dbe3;
+  --danger-bg: #fef2f2;
+  --danger-fg: #b91c1c;
+  --danger-border: #fecaca;
+
+  font-family:
+    'Inter',
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  line-height: 1.45;
+  color: var(--text-strong);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-strong: #f4f4f7;
+    --muted: #9ca3af;
+    --muted-2: #6b7280;
+    --bg: #111116;
+    --column-bg: #18181f;
+    --column-border: #2a2a34;
+    --column-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --card-bg: #1c1c24;
+    --card-border: #2e2e3a;
+    --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --overlay-shadow:
+      0 12px 32px rgba(0, 0, 0, 0.45),
+      0 4px 12px rgba(0, 0, 0, 0.35);
+    --drag-bg: #22222c;
+    --accent: #818cf8;
+    --accent-soft: rgba(129, 140, 248, 0.12);
+    --pill-bg: rgba(129, 140, 248, 0.15);
+    --pill-fg: #c7d2fe;
+    --pill-border: rgba(129, 140, 248, 0.35);
+    --dialog-bg: #1a1a22;
+    --dialog-border: #2e2e3a;
+    --dialog-shadow:
+      0 24px 48px rgba(0, 0, 0, 0.5),
+      0 8px 16px rgba(0, 0, 0, 0.35);
+    --input-bg: #14141a;
+    --input-border: #3b3b48;
+    --danger-bg: rgba(127, 29, 29, 0.25);
+    --danger-fg: #fca5a5;
+    --danger-border: rgba(248, 113, 113, 0.35);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+}
